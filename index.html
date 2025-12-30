@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Dzakwan Profile</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* ===== GLOBAL ===== */
+body {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #eaeaea;
+  font-family: 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+}
+
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #ff4ecd !important;
+}
+
+/* ===== PROFILE ===== */
+.profile {
+  margin-top: 120px;
+  text-align: center;
+}
+
+.profile img {
+  width: 190px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #ff4ecd;
+  box-shadow: 0 0 30px #ff4ecd;
+}
+
+.profile h2 {
+  margin-top: 20px;
+  font-weight: bold;
+  font-family: Boomster, sans-serif;
+}
+
+.profile h4 {
+  opacity: 0.8;
+}
+
+/* ===== ABOUT ===== */
+.biodata {
+  background: #111;
+  padding: 100px 0;
+}
+
+.biodata h1 {
+  margin-bottom: 60px;
+  font-family: Graff Punks, sans-serif;
+}
+
+.biodata .row {
+  gap: 40px;
+}
+
+.mulai, .selesai {
+  color: #ff4ecd;
+  font-weight: 600;
+}
+
+/* ===== BUTTON ===== */
+.btn-danger {
+  background: linear-gradient(135deg, #ff4ecd, #ff2f6d);
+  border: none;
+}
+
+.btn-danger:hover {
+  transform: scale(1.05);
+}
+
+/* ===== ACHIEVEMENT ===== */
+.achievement {
+  padding: 100px 0;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  border: none;
+  color: #fff;
+  backdrop-filter: blur(15px);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 40px rgba(255,78,205,0.4);
+}
+
+/* ===== CONTACT ===== */
+.footer {
+  background: #0a0a0a;
+  padding: 80px 0;
+}
+
+.contact a {
+  font-size: 28px;
+  color: #fff;
+  margin: 0 15px;
+  transition: 0.3s;
+}
+
+.contact a:hover {
+  color: #ff4ecd;
+}
+
+.watermark {
+  margin-top: 30px;
+  opacity: 0.6;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .profile img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .biodata {
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">My Profile</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#aboutme">About Me</a></li>
+        <li class="nav-item"><a class="nav-link" href="#achievement">Achievement</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section>
+  <div class="container profile">
+    <img src="akan.jpeg">
+    <h2>Muhammad Dzakwan Nur Aqli</h2>
+    <h4>Oasis Member</h4>
+  </div>
+</section>
+
+<section id="aboutme" class="biodata">
+  <h1 class="text-center">ABOUT ME</h1>
+  <div class="container">
+    <div class="row">
+      <div class="col-md">
+        Hai, perkenalkan nama saya Dzakwan. Saya suka basket, gitar, dan dunia teknologi. Introvert di awal, extrovert jika sudah dekat.
+      </div>
+      <div class="col-md text-center">
+        <p class="mulai">Started On 2016</p>
+        <button class="btn btn-danger">Pendidikan MI</button>
+        <p class="selesai">Finished On 2023</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="achievement" class="achievement">
+  <div class="container">
+    <h1 class="text-center">ACHIEVEMENT</h1>
+    <div class="row justify-content-center g-4">
+      <div class="col-md-4">
+        <div class="card p-4 text-center">
+          <h5>Ranking Kelas</h5>
+          <p>MI Fathan Mubina</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 text-center">
+          <h5>Juara Basket</h5>
+          <p>SMP Negeri 1 Ciawi</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="footer text-center">
+  <h1>CONTACT</h1>
+  <div class="contact">
+    <a href="#"><i class="fab fa-whatsapp"></i></a>
+    <a href="#"><i class="fab fa-instagram"></i></a>
+    <a href="#"><i class="fab fa-tiktok"></i></a>
+  </div>
+  <p class="watermark">Created by Dzakwan est.2025</p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
